@@ -3532,3 +3532,17 @@ plugins:
   pushed_at: '2026-11-27'
   reason: popularity-threshold
   discovered: '2026-11-27'
+- name: designmd-skills
+  marketplace: fcakyon/claude-codex-settings
+  author: fcakyon
+  stars: 1223
+  pushed_at: '2026-11-29'
+  reason: popularity-threshold
+  discovered: '2026-11-29'
+- name: antialgorithm
+  marketplace: mankidev/antialgorithm
+  author: mankidev
+  stars: 1003
+  pushed_at: '2026-11-26'
+  reason: popularity-threshold
+  discovered: '2026-11-29'

@@ -4,6 +4,13 @@ Append-only audit trail. Newest first.
 
 ---
 
+## 2026-11-29T18:12:21+00:00
+
+- **Outcome**: discovered 2 new plugin(s); manifest now tracks 508
+- **Added this cycle**:
+  - fcakyon/claude-codex-settings::designmd-skills (popularity-threshold)
+  - mankidev/antialgorithm::antialgorithm (popularity-threshold)
+
 ## 2026-11-29T09:29:43+00:00
 
 - **Outcome**: no new plugins; manifest unchanged at 506
