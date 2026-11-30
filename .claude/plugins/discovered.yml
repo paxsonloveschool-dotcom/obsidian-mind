@@ -3546,3 +3546,45 @@ plugins:
   pushed_at: '2026-11-26'
   reason: popularity-threshold
   discovered: '2026-11-29'
+- name: gongwen
+  marketplace: duyunzhoudyz/dyz-gongwen-skills
+  author: duyunzhoudyz
+  stars: 1001
+  pushed_at: '2026-11-30'
+  reason: popularity-threshold
+  discovered: '2026-11-30'
+- name: gongwen-grassroots
+  marketplace: duyunzhoudyz/dyz-gongwen-skills
+  author: duyunzhoudyz
+  stars: 1001
+  pushed_at: '2026-11-30'
+  reason: popularity-threshold
+  discovered: '2026-11-30'
+- name: gongwen-hospital
+  marketplace: duyunzhoudyz/dyz-gongwen-skills
+  author: duyunzhoudyz
+  stars: 1001
+  pushed_at: '2026-11-30'
+  reason: popularity-threshold
+  discovered: '2026-11-30'
+- name: gongwen-university
+  marketplace: duyunzhoudyz/dyz-gongwen-skills
+  author: duyunzhoudyz
+  stars: 1001
+  pushed_at: '2026-11-30'
+  reason: popularity-threshold
+  discovered: '2026-11-30'
+- name: gongwen-k12
+  marketplace: duyunzhoudyz/dyz-gongwen-skills
+  author: duyunzhoudyz
+  stars: 1001
+  pushed_at: '2026-11-30'
+  reason: popularity-threshold
+  discovered: '2026-11-30'
+- name: gongwen-soe
+  marketplace: duyunzhoudyz/dyz-gongwen-skills
+  author: duyunzhoudyz
+  stars: 1001
+  pushed_at: '2026-11-30'
+  reason: popularity-threshold
+  discovered: '2026-11-30'

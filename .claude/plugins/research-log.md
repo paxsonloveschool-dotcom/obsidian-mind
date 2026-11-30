@@ -4,6 +4,17 @@ Append-only audit trail. Newest first.
 
 ---
 
+## 2026-11-30T08:52:54+00:00
+
+- **Outcome**: discovered 6 new plugin(s); manifest now tracks 514
+- **Added this cycle**:
+  - duyunzhoudyz/dyz-gongwen-skills::gongwen (popularity-threshold)
+  - duyunzhoudyz/dyz-gongwen-skills::gongwen-grassroots (popularity-threshold)
+  - duyunzhoudyz/dyz-gongwen-skills::gongwen-hospital (popularity-threshold)
+  - duyunzhoudyz/dyz-gongwen-skills::gongwen-university (popularity-threshold)
+  - duyunzhoudyz/dyz-gongwen-skills::gongwen-k12 (popularity-threshold)
+  - duyunzhoudyz/dyz-gongwen-skills::gongwen-soe (popularity-threshold)
+
 ## 2026-11-30T00:21:52+00:00
 
 - **Outcome**: no new plugins; manifest unchanged at 508
