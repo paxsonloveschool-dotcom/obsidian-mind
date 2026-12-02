@@ -4,6 +4,13 @@ Append-only audit trail. Newest first.
 
 ---
 
+## 2026-12-02T08:34:34+00:00
+
+- **Outcome**: discovered 2 new plugin(s); manifest now tracks 516
+- **Added this cycle**:
+  - devcelio/resume-template::latex-resume (popularity-threshold)
+  - AgriciDaniel/claude-ads::paid-ads (popularity-threshold)
+
 ## 2026-12-01T10:56:32+00:00
 
 - **Outcome**: no new plugins; manifest unchanged at 514

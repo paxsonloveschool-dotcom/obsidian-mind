@@ -3588,3 +3588,17 @@ plugins:
   pushed_at: '2026-11-30'
   reason: popularity-threshold
   discovered: '2026-11-30'
+- name: latex-resume
+  marketplace: devcelio/resume-template
+  author: devcelio
+  stars: 1778
+  pushed_at: '2026-12-01'
+  reason: popularity-threshold
+  discovered: '2026-12-02'
+- name: paid-ads
+  marketplace: AgriciDaniel/claude-ads
+  author: AgriciDaniel
+  stars: 11486
+  pushed_at: '2026-12-02'
+  reason: popularity-threshold
+  discovered: '2026-12-02'
