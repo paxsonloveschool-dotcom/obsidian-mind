@@ -3602,3 +3602,10 @@ plugins:
   pushed_at: '2026-12-02'
   reason: popularity-threshold
   discovered: '2026-12-02'
+- name: marketing-engineering-skills
+  marketplace: Ryze-AI-Adgent/marketing-engineering-skills
+  author: Ryze-AI-Adgent
+  stars: 8688
+  pushed_at: '2026-12-03'
+  reason: popularity-threshold
+  discovered: '2026-12-03'

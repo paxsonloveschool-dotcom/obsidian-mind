@@ -4,6 +4,12 @@ Append-only audit trail. Newest first.
 
 ---
 
+## 2026-12-03T10:42:09+00:00
+
+- **Outcome**: discovered 1 new plugin(s); manifest now tracks 517
+- **Added this cycle**:
+  - Ryze-AI-Adgent/marketing-engineering-skills::marketing-engineering-skills (popularity-threshold)
+
 ## 2026-12-02T08:34:34+00:00
 
 - **Outcome**: discovered 2 new plugin(s); manifest now tracks 516
