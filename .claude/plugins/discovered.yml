@@ -3609,3 +3609,24 @@ plugins:
   pushed_at: '2026-12-03'
   reason: popularity-threshold
   discovered: '2026-12-03'
+- name: watch
+  marketplace: clipy-recorder/clipy
+  author: clipy-recorder
+  stars: 2015
+  pushed_at: '2026-12-06'
+  reason: popularity-threshold
+  discovered: '2026-12-06'
+- name: record
+  marketplace: clipy-recorder/clipy
+  author: clipy-recorder
+  stars: 2015
+  pushed_at: '2026-12-06'
+  reason: popularity-threshold
+  discovered: '2026-12-06'
+- name: clipy-record
+  marketplace: clipy-recorder/clipy
+  author: clipy-recorder
+  stars: 2015
+  pushed_at: '2026-12-06'
+  reason: popularity-threshold
+  discovered: '2026-12-06'
