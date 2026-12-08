@@ -4,6 +4,12 @@ Append-only audit trail. Newest first.
 
 ---
 
+## 2026-12-08T10:46:22+00:00
+
+- **Outcome**: discovered 1 new plugin(s); manifest now tracks 522
+- **Added this cycle**:
+  - fcakyon/claude-codex-settings::capture (popularity-threshold)
+
 ## 2026-12-07T23:58:47+00:00
 
 - **Outcome**: no new plugins; manifest unchanged at 521
