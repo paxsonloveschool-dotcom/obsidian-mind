@@ -3644,3 +3644,17 @@ plugins:
   pushed_at: '2026-12-08'
   reason: popularity-threshold
   discovered: '2026-12-08'
+- name: arckit-uk-homeoffice
+  marketplace: tractorjuice/arc-kit
+  author: tractorjuice
+  stars: 2295
+  pushed_at: '2026-12-09'
+  reason: popularity-threshold
+  discovered: '2026-12-09'
+- name: arckit-uk-defra
+  marketplace: tractorjuice/arc-kit
+  author: tractorjuice
+  stars: 2295
+  pushed_at: '2026-12-09'
+  reason: popularity-threshold
+  discovered: '2026-12-09'

@@ -4,6 +4,13 @@ Append-only audit trail. Newest first.
 
 ---
 
+## 2026-12-09T22:09:29+00:00
+
+- **Outcome**: discovered 2 new plugin(s); manifest now tracks 524
+- **Added this cycle**:
+  - tractorjuice/arc-kit::arckit-uk-homeoffice (popularity-threshold)
+  - tractorjuice/arc-kit::arckit-uk-defra (popularity-threshold)
+
 ## 2026-12-09T06:49:04+00:00
 
 - **Outcome**: no new plugins; manifest unchanged at 522
