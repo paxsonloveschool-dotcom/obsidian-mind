@@ -3658,3 +3658,10 @@ plugins:
   pushed_at: '2026-12-09'
   reason: popularity-threshold
   discovered: '2026-12-09'
+- name: cocoindex-code
+  marketplace: cocoindex-io/cocoindex-code
+  author: cocoindex-io
+  stars: 3009
+  pushed_at: '2026-12-10'
+  reason: popularity-threshold
+  discovered: '2026-12-11'

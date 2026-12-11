@@ -4,6 +4,12 @@ Append-only audit trail. Newest first.
 
 ---
 
+## 2026-12-11T03:45:03+00:00
+
+- **Outcome**: discovered 1 new plugin(s); manifest now tracks 525
+- **Added this cycle**:
+  - cocoindex-io/cocoindex-code::cocoindex-code (popularity-threshold)
+
 ## 2026-12-10T10:25:34+00:00
 
 - **Outcome**: no new plugins; manifest unchanged at 524
