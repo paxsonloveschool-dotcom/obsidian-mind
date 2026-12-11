@@ -4,6 +4,18 @@ Append-only audit trail. Newest first.
 
 ---
 
+## 2026-12-11T20:11:34+00:00
+
+- **Outcome**: discovered 7 new plugin(s); manifest now tracks 532
+- **Added this cycle**:
+  - scrolltide/ai-studio-skill::ai-studio (popularity-threshold)
+  - scrolltide/ai-studio-skill::components (popularity-threshold)
+  - scrolltide/ai-studio-skill::shaders (popularity-threshold)
+  - scrolltide/ai-studio-skill::sections (popularity-threshold)
+  - scrolltide/ai-studio-skill::ui (popularity-threshold)
+  - DeadInternetStudios/100x-engineer-skill::100x-engineer-skill (popularity-threshold)
+  - artokun/comfyui-mcp::comfy (popularity-threshold)
+
 ## 2026-12-11T03:45:03+00:00
 
 - **Outcome**: discovered 1 new plugin(s); manifest now tracks 525
